@@ -1,0 +1,62 @@
+.chat-container {
+  margin-top: 20px;
+  padding: 15px;
+  background: #0f172a;
+  border-radius: 12px;
+  color: white;
+}
+
+.chat-messages {
+  max-height: 250px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #020617;
+  border-radius: 10px;
+}
+
+.message {
+  padding: 8px 12px;
+  margin: 6px 0;
+  border-radius: 12px;
+  max-width: 60%;
+  word-wrap: break-word;
+}
+
+/* LEFT (Owner) */
+.left {
+  background: #1e293b;
+  color: white;
+  text-align: left;
+}
+
+/* RIGHT (You) */
+.right {
+  background: #22c55e;
+  color: black;
+  margin-left: auto;
+  text-align: right;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.chat-input button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}

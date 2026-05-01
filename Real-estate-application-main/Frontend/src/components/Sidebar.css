@@ -1,0 +1,33 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  position: fixed;
+
+  background: linear-gradient(180deg, #020617, #0f172a);
+  padding: 20px;
+  color: white;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ACTIVE EFFECT */
+.sidebar li:hover {
+  background: linear-gradient(90deg, #ff4d6d, #ff7a18);
+  color: white;
+  transform: translateX(5px);
+}
